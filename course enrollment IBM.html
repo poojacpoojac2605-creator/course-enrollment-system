@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Enrollment System</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+input, select, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+</style>
+
+<script>
+function enrollStudent() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let course = document.getElementById("course").value;
+
+    if(name && email && course) {
+        alert("Enrollment Successful!\n\nName: " + name +
+              "\nCourse: " + course);
+    } else {
+        alert("Please fill all fields.");
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Course Enrollment System</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="email" id="email" placeholder="Email">
+
+    <select id="course">
+        <option value="">Select Course</option>
+        <option>CS</option>
+        <option>Artifical</option>
+        <option>Data Science</option>
+        <option>Java Programming</option>
+    </select>
+
+    <button onclick="enrollStudent()">Enroll</button>
+</div>
+
+</body>
+</html>
